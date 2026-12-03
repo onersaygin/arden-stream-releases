@@ -3,5 +3,14 @@
   <channel>
     <title>Arden Stream</title>
     <!-- ogeler -->
+    <item>
+      <title>Arden Stream 1.0.0</title>
+      <pubDate>Thu, 03 Dec 2026 15:46:05 -0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>İlk resmi sürüm</li><li>TV, film ve dizi; hızlı kanal açma</li><li>Altyazı boyutu: Küçük, Orta, Büyük, Çok büyük</li><li>Otomatik güncelleme</li></ul>]]></description>
+      <enclosure url="https://github.com/onersaygin/arden-stream-releases/releases/download/v1.0.0/Arden-Stream-1.0.0.dmg" sparkle:edSignature="hCqdzyd9bE1LG5UhOqGNymbDURj2ah+aNxuj4kbWUpfsQ/9X9wOxjd/KQukrvSY4S256rx711LIqNQ7x8IYHDA==" length="42684480" type="application/octet-stream"/>
+    </item>
   </channel>
 </rss>
