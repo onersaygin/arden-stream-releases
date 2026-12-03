@@ -4,6 +4,15 @@
     <title>Arden Stream</title>
     <!-- ogeler -->
     <item>
+      <title>Arden Stream 1.1.0</title>
+      <pubDate>Thu, 03 Dec 2026 21:02:36 -0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Yepyeni görünüm: Apple tarzı cam tasarım</li><li>Açık, koyu ve otomatik tema</li><li>TV, Film ve Dizi için ayrı renkler</li><li>Yeni uygulama simgesi ve logo</li><li>Geliştirici bilgisi Ayarlar → Hakkında&#x27;ya taşındı</li></ul>]]></description>
+      <enclosure url="https://github.com/onersaygin/arden-stream-releases/releases/download/v1.1.0/Arden-Stream-1.1.0.dmg" sparkle:edSignature="vAs3dzFNpaiEgZHZ7TVSUgSTo5vzX1Cwf/H4a4Oe6ogaAraveZkhTTyOQTl39VJkwxFoeUI9O+u7N4hV3Pu3Dg==" length="40543987" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Arden Stream 1.0.0</title>
       <pubDate>Thu, 03 Dec 2026 15:46:05 -0000</pubDate>
       <sparkle:version>3</sparkle:version>
