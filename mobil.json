@@ -1,0 +1,13 @@
+{
+  "surum": "1.0.0",
+  "derleme": 2,
+  "adres": "https://github.com/onersaygin/arden-stream-releases/releases/download/mobil-v1.0.0/Arden-Stream-Mobil-1.0.0.apk",
+  "sha256": "0f74fd8876fecc2a014ed3d9363063900887251a5c367117c4634f79aa29193e",
+  "enDusukAndroid": 24,
+  "notlar": [
+    "Android telefon ve tablet için ilk sürüm",
+    "TV, film ve dizi; favoriler ve kaldığın yerden devam",
+    "Dokunmatik kontroller: kaydırarak kanal değiştirme, çift dokunuşla 10 sn geri / ileri",
+    "Uygulama içinden güncelleme"
+  ]
+}
