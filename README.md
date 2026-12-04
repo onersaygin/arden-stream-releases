@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="logo.png" alt="Arden Stream logosu" width="128">
+  <img src="logo.png" alt="CoreA Stream logosu" width="128">
 </p>
 
-<h1 align="center">Arden Stream</h1>
+<h1 align="center">CoreA Stream</h1>
 
 <p align="center">
   Mac için hızlı ve sade bir IPTV oynatıcı: canlı TV, filmler ve diziler tek pencerede.
 </p>
 
 <p align="center">
-  <a href="https://github.com/onersaygin/arden-stream-releases/releases/latest"><b>⬇︎ En son sürümü indir</b></a>
+  <a href="https://github.com/onersaygin/corea-stream-releases/releases/latest"><b>⬇︎ En son sürümü indir</b></a>
 </p>
 
 <p align="center">
@@ -84,9 +84,9 @@
 
 ## Kurulum
 
-1. [En son sürüm](https://github.com/onersaygin/arden-stream-releases/releases/latest) sayfasından **DMG** dosyasını indir.
-2. DMG'yi aç ve **Arden Stream**'i **Uygulamalar** klasörüne sürükle.
-3. İlk açılışta macOS uyarı verirse uyarıyı kapat, **Sistem Ayarları → Gizlilik ve Güvenlik**'e git ve "Arden Stream" satırındaki **"Yine de Aç"** düğmesine bas. Bu yalnızca bir kez gerekir.
+1. [En son sürüm](https://github.com/onersaygin/corea-stream-releases/releases/latest) sayfasından **DMG** dosyasını indir.
+2. DMG'yi aç ve **CoreA Stream**'i **Uygulamalar** klasörüne sürükle.
+3. İlk açılışta macOS uyarı verirse uyarıyı kapat, **Sistem Ayarları → Gizlilik ve Güvenlik**'e git ve "CoreA Stream" satırındaki **"Yine de Aç"** düğmesine bas. Bu yalnızca bir kez gerekir.
 
 ## Gereksinimler
 
