@@ -128,6 +128,14 @@ Sonraki sürümler uygulamanın içinden güncellenir. Önceki adla kurulmuş es
   <img src="ekran/android_tv_film.png" alt="Google TV'de film ızgarası, kumandayla gezinme" width="820">
 </p>
 
+<p align="center">
+  <img src="ekran/android_tablet_film.png" alt="Tablette film ızgarası" width="820">
+</p>
+
+<p align="center">
+  <img src="ekran/android_telefon_karsilama.png" alt="Telefonda karşılama ekranı" width="820">
+</p>
+
 ---
 
 Her iki sürüm için de bir Xtream ya da M3U IPTV hesabı gerekir.
