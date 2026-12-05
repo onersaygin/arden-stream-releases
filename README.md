@@ -5,7 +5,7 @@
 <h1 align="center">Nedra TV</h1>
 
 <p align="center">
-  Mac, Android telefon ve tablet için hızlı ve sade bir IPTV oynatıcı: canlı TV, filmler ve diziler tek yerde.
+  Mac, Google TV, Android telefon ve tablet için hızlı ve sade bir IPTV oynatıcı: canlı TV, filmler ve diziler tek yerde.
 </p>
 
 <p align="center">
@@ -96,18 +96,37 @@
 
 **Gereksinimler:** macOS 13 ve üstü · Apple Silicon ve Intel Mac'ler
 
-### 📱 Android telefon ve tablet
+### 📺 Android: Google TV, telefon ve tablet
+
+Google TV / Android TV, telefon ve tablet **aynı uygulamayı** kullanır; tek dosya indirilir. TV'de kumandayla, telefonda ve tablette dokunarak kullanılır.
 
 **[⬇︎ En son Android sürümünü indir (APK)](https://github.com/onersaygin/nedra-tv-releases/releases/download/android-son/nedra-tv.apk)**
 
-1. Telefonda ya da tablette yukarıdaki bağlantıya dokunarak **nedra-tv.apk** dosyasını indir.
+**Telefon ve tablet**
+
+1. Yukarıdaki bağlantıya dokunarak **nedra-tv.apk** dosyasını indir.
 2. İndirilen dosyayı aç.
 3. Android "bilinmeyen kaynaklardan yükleme" izni isterse indirdiğin uygulamaya (ör. Chrome) bir kez izin ver.
-4. **Yükle**'ye dokun. Sonraki sürümler uygulamanın içinden güncellenir.
+4. **Yükle**'ye dokun.
 
-**Gereksinimler:** Android 7.0 ve üstü · uygulama yatay kullanılır
+**Google TV / Android TV**
 
-ANDROID_GORSELLER
+1. TV'de Google Play'den **Downloader** uygulamasını kur.
+2. Downloader'a şu adresi yaz ve indir: `https://github.com/onersaygin/nedra-tv-releases/releases/download/android-son/nedra-tv.apk`
+3. Android, Downloader'a "bilinmeyen uygulamaları yükleme" izni sorarsa bir kez izin ver, sonra **Yükle**'yi seç.
+4. Nedra TV, TV'nin ana ekranındaki uygulamalar arasında görünür.
+
+Sonraki sürümler uygulamanın içinden güncellenir. Önceki adla kurulmuş eski Android uygulaması varsa önce onu kaldır (favoriler ve izleme ilerlemesi yeni uygulamaya taşınmaz).
+
+**Gereksinimler:** Android 7.0 ve üstü · Google TV / Android TV, telefon ve tablet · uygulama yatay kullanılır
+
+<p align="center">
+  <img src="ekran/android_tv_karsilama.png" alt="Google TV'de karşılama ekranı" width="820">
+</p>
+
+<p align="center">
+  <img src="ekran/android_tv_film.png" alt="Google TV'de film ızgarası, kumandayla gezinme" width="820">
+</p>
 
 ---
 
