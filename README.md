@@ -1,15 +1,17 @@
 <p align="center">
-  <img src="logo.png" alt="CoreA Stream logosu" width="128">
+  <img src="logo.png" alt="Nedra TV logosu" width="128">
 </p>
 
-<h1 align="center">CoreA Stream</h1>
+<h1 align="center">Nedra TV</h1>
 
 <p align="center">
-  Mac için hızlı ve sade bir IPTV oynatıcı: canlı TV, filmler ve diziler tek pencerede.
+  Mac, Android telefon ve tablet için hızlı ve sade bir IPTV oynatıcı: canlı TV, filmler ve diziler tek yerde.
 </p>
 
 <p align="center">
-  <a href="https://github.com/onersaygin/corea-stream-releases/releases/latest"><b>⬇︎ En son sürümü indir</b></a>
+  <a href="https://github.com/onersaygin/nedra-tv-releases/releases/latest"><b>⬇︎ macOS için indir</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/onersaygin/nedra-tv-releases/releases/download/android-son/nedra-tv.apk"><b>⬇︎ Android için indir</b></a>
 </p>
 
 <p align="center">
@@ -82,14 +84,31 @@
   </picture>
 </p>
 
-## Kurulum
+## İndir ve kur
 
-1. [En son sürüm](https://github.com/onersaygin/corea-stream-releases/releases/latest) sayfasından **DMG** dosyasını indir.
-2. DMG'yi aç ve **CoreA Stream**'i **Uygulamalar** klasörüne sürükle.
-3. İlk açılışta macOS uyarı verirse uyarıyı kapat, **Sistem Ayarları → Gizlilik ve Güvenlik**'e git ve "CoreA Stream" satırındaki **"Yine de Aç"** düğmesine bas. Bu yalnızca bir kez gerekir.
+### 🖥️ macOS
 
-## Gereksinimler
+**[⬇︎ En son macOS sürümünü indir (DMG)](https://github.com/onersaygin/nedra-tv-releases/releases/latest)**
 
-- macOS 13 ve üstü
-- Apple Silicon ve Intel Mac'ler
-- Bir Xtream ya da M3U IPTV hesabı
+1. [En son sürüm](https://github.com/onersaygin/nedra-tv-releases/releases/latest) sayfasından **DMG** dosyasını indir.
+2. DMG'yi aç ve **Nedra TV**'yi **Uygulamalar** klasörüne sürükle.
+3. İlk açılışta macOS uyarı verirse uyarıyı kapat, **Sistem Ayarları → Gizlilik ve Güvenlik**'e git ve "Nedra TV" satırındaki **"Yine de Aç"** düğmesine bas. Bu yalnızca bir kez gerekir.
+
+**Gereksinimler:** macOS 13 ve üstü · Apple Silicon ve Intel Mac'ler
+
+### 📱 Android telefon ve tablet
+
+**[⬇︎ En son Android sürümünü indir (APK)](https://github.com/onersaygin/nedra-tv-releases/releases/download/android-son/nedra-tv.apk)**
+
+1. Telefonda ya da tablette yukarıdaki bağlantıya dokunarak **nedra-tv.apk** dosyasını indir.
+2. İndirilen dosyayı aç.
+3. Android "bilinmeyen kaynaklardan yükleme" izni isterse indirdiğin uygulamaya (ör. Chrome) bir kez izin ver.
+4. **Yükle**'ye dokun. Sonraki sürümler uygulamanın içinden güncellenir.
+
+**Gereksinimler:** Android 7.0 ve üstü · uygulama yatay kullanılır
+
+ANDROID_GORSELLER
+
+---
+
+Her iki sürüm için de bir Xtream ya da M3U IPTV hesabı gerekir.
